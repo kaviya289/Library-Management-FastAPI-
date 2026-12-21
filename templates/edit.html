@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Book</title>
+	<style>
+		form {
+            background: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 80%;
+        }
+
+        input {
+            padding: 8px;
+            margin: 7px;
+        }
+		button {
+            padding: 9px 15px;
+            background: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+	</style>
+</head>
+
+<body>
+
+<h1>UPDATE BOOK DETAILS</h1>
+
+<form action="/updatebook/{{ book[0] }}" method="post">
+
+    Book Name:
+    <input type="text"
+           name="book_name"
+           value="{{ book[1] }}"
+           required>
+    <br><br>
+
+    Author:
+    <input type="text"
+           name="author"
+           value="{{ book[2] }}"
+           required>
+    <br><br>
+
+    Category:
+    <input type="text"
+           name="category"
+           value="{{ book[3] }}"
+           required>
+    <br><br>
+
+    Price:
+    <input type="number"
+           name="price"
+           step="0.01"
+           value="{{ book[4] }}"
+           required>
+    <br><br>
+
+    Quantity:
+    <input type="number"
+           name="quantity"
+           value="{{ book[5] }}"
+           required>
+    <br><br>
+
+    Published Date:
+    <input type="date"
+           name="published_date"
+           value="{{ book[6] }}"
+           required>
+    <br><br>
+
+    <button type="submit">UPDATE BOOK</button>
+
+</form>
+
+<a href="/">Back to Home</a>
+
+</body>
+</html>
