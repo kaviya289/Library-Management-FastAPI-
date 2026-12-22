@@ -2,6 +2,7 @@ from fastapi import FastAPI, Response, Form
 from datetime import date
 from jinja2 import Environment, FileSystemLoader
 import pymysql
+import os
 
 app = FastAPI()
 
@@ -10,7 +11,7 @@ def get_connection():
     return pymysql.connect(
         host="localhost",
         user="root",
-        password="DB_PASSWORD",
+        password=os.getenv("DB_PASSWORD"),
         database="library"
     )
 
