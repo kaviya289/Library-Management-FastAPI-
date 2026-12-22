@@ -10,7 +10,7 @@ def get_connection():
     return pymysql.connect(
         host="localhost",
         user="root",
-        password="***REMOVED***",
+        password="YOUR_DB_PASSWORD",
         database="library"
     )
 
